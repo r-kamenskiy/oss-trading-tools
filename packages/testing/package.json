@@ -1,0 +1,49 @@
+{
+  "name": "@oss-schema/testing",
+  "version": "0.1.0",
+  "description": "Strategy testing framework for OSS — scenario testing, snapshot testing, and assertions",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "clean": "rm -rf dist",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "yaml": "^2.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "tsup": "^8.0.0",
+    "vitest": "^2.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oss-schema/oss-schema.git",
+    "directory": "packages/testing"
+  },
+  "homepage": "https://oss-spec.org",
+  "keywords": [
+    "trading",
+    "strategy",
+    "schema",
+    "oss",
+    "open-strategy-schema",
+    "testing",
+    "test-runner",
+    "assertions"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

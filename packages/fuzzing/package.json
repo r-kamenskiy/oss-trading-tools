@@ -1,0 +1,45 @@
+{
+  "name": "@oss-schema/fuzzing",
+  "version": "0.1.0",
+  "description": "Fuzzing and benchmarking tools for OSS schema and expression validation",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "clean": "rm -rf dist",
+    "lint": "eslint src/"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oss-schema/oss-schema.git",
+    "directory": "packages/fuzzing"
+  },
+  "homepage": "https://oss-spec.org",
+  "keywords": [
+    "trading",
+    "strategy",
+    "schema",
+    "oss",
+    "open-strategy-schema",
+    "fuzzing",
+    "security",
+    "testing"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

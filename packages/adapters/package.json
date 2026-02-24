@@ -1,0 +1,47 @@
+{
+  "name": "@oss-schema/adapters",
+  "version": "0.1.0",
+  "description": "Exchange adapter interface and implementations for OSS runtime",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "clean": "rm -rf dist",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "yaml": "^2.7.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oss-schema/oss-schema.git",
+    "directory": "packages/adapters"
+  },
+  "homepage": "https://oss-spec.org",
+  "keywords": [
+    "trading",
+    "strategy",
+    "schema",
+    "oss",
+    "open-strategy-schema",
+    "adapters",
+    "exchange",
+    "ccxt"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

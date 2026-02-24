@@ -1,0 +1,48 @@
+{
+  "name": "@oss-schema/security",
+  "version": "0.1.0",
+  "description": "Security tools for OSS: signing, audit, rate limiting, sandbox",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "clean": "rm -rf dist",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "@oss-schema/canonical": "^1.0.0",
+    "yaml": "^2.7.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oss-schema/oss-schema.git",
+    "directory": "packages/security"
+  },
+  "homepage": "https://oss-spec.org",
+  "keywords": [
+    "trading",
+    "strategy",
+    "schema",
+    "oss",
+    "open-strategy-schema",
+    "security",
+    "signing",
+    "integrity"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
